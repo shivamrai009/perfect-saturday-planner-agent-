@@ -4,6 +4,8 @@ An agent that plans a Saturday around your city, budget, time, mood, interests a
 
 **Live URL:** _add after deploying_
 
+![The planner showing a 4-hour Bangalore plan for the assignment's example input: cost, time and stop count, then the first stops with why each one fits](docs/screenshot.png)
+
 ## Run it
 
 ```bash
