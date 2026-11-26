@@ -2,7 +2,7 @@
 
 An agent that plans a Saturday around your city, budget, time, mood, interests and constraints. It looks up real places, checks its own plan against your constraints, repairs it when a check fails, and shows every step it took.
 
-**Live URL:** _add after deploying_
+**Live URL:** https://perfect-saturday-planner-agent.vercel.app/
 
 ![The planner showing a 4-hour Bangalore plan for the assignment's example input: cost, time and stop count, then the first stops with why each one fits](docs/screenshot.png)
 
